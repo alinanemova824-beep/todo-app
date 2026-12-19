@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #ede9fe 0%, #e0f2fe 100%);
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#root {
+  width: 100%;
+  max-width: 540px;
+  margin-top: 40px;
+  padding: 28px 32px;
+  background-color: #f8f7fc;
+  border: 1px solid #ddd6fe;
+  border-radius: 18px;
+  box-shadow: 0 14px 34px rgba(30, 41, 59, 0.08);
+}
+
+h1 {
+  margin: 0 0 22px 0;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  color: #1e1b4b;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  background-color: #ffffff;
+  color: #0f172a;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]::placeholder {
+  color: #94a3b8;
+}
+
+input[type="text"]:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.15);
+}
+
+button {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #eef2ff;
+  color: #312e81;
+  transition: all 0.15s ease;
+}
+
+button:hover {
+  background-color: #e0e7ff;
+}
+
+form button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #14b8a6, #0d9488);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+}
+
+.filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.filter-panel label,
+.filter-panel div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+  font-size: 14.5px;
+  color: #1e293b;
+}
+
+li button:last-child {
+  background-color: #fce7f3;
+  border-color: #fbcfe8;
+  color: #be185d;
+}
+
+li button:last-child:hover {
+  background-color: #fbcfe8;
+}
+
+.completed {
+  background-color: #f1f5f9;
+  opacity: 0.75;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+body.dark-theme {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark-theme #root {
+  background-color: #161d2f;
+  border-color: #263147;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+body.dark-theme h1 {
+  color: #ffffff;
+}
+
+body.dark-theme input[type="text"] {
+  background-color: #20293d;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+body.dark-theme input[type="text"]::placeholder {
+  color: #64748b;
+}
+
+body.dark-theme input[type="text"]:focus {
+  border-color: #2dd4bf;
+  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.15);
+}
+
+body.dark-theme button {
+  background-color: #263147;
+  border-color: #3b475e;
+  color: #cbd5e1;
+}
+
+body.dark-theme button:hover {
+  background-color: #334155;
+}
+
+body.dark-theme form button {
+  background: linear-gradient(135deg, #2dd4bf, #14b8a6);
+  border: none;
+  color: #042f2e;
+}
+
+body.dark-theme form button:hover {
+  background: linear-gradient(135deg, #5eead4, #2dd4bf);
+}
+
+body.dark-theme.filter-panel {
+  color: #cbd5e1;
+}
+
+body.dark-theme li {
+  background-color: #1c2538;
+  border-color: #2b374f;
+}
+
+body.dark-theme li span {
+  color: #f1f5f9;
+}
+
+body.dark-theme li button:last-child {
+  background-color: #382736;
+  border-color: #5c3648;
+  color: #fda4af;
+}
+
+body.dark-theme li button:last-child:hover {
+  background-color: #4c2d42;
+}
+
+body.dark-theme .completed {
+  background-color: #182030;
+}
+
+body.dark-theme .completed span {
+  color: #64748b;
+}
